@@ -4,7 +4,6 @@
 ![Cadence](https://img.shields.io/badge/Cadence-Virtuoso_IC23.1_|_Spectre-B91C1C)
 ![Process](https://img.shields.io/badge/PDK-GPDK_45nm-0F766E)
 ![Automation](https://img.shields.io/badge/SKILL-autosim.il_%26_autoro-1D4ED8)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
 
 Transistor-level **Cadence Virtuoso / Spectre** implementation and automated characterization suite reproducing the **Hybrid Pass-Transistor logic with Static CMOS output (HPSC)** standard-cell library from:
 
@@ -152,7 +151,6 @@ DCMOS-hpsc-super-vth-standard-cells/
 │   └── plot_benchmarks.py                # Reproducible benchmark figure generator
 ├── tests/
 │   └── test_autoro_tools.py              # Offline unit & library integrity tests
-├── LICENSE                               # MIT License
 └── requirements.txt                      # Python plotting/testing dependencies
 ```
 
@@ -225,6 +223,10 @@ python scripts/plot_benchmarks.py
 5. **Akshat Kashyap**
 6. **Anirudh R Rao**
 
-## License
+## Usage & Attribution
 
-Released under the [MIT License](LICENSE).
+No open-source license is applied to this repository. It is published for academic, educational, and portfolio reference.
+
+- **Project artifacts:** The Cadence Virtuoso schematics, SKILL/Python automation scripts (`autosim.il`, `autoro_tools.py`, `autosim_plot.py`, `plot_benchmarks.py`), and simulation analysis are joint work of the six listed team members. Please contact the authors before redistributing or reusing the library outside personal study.
+- **Third-party PDK & EDA tools:** No Cadence PDK (`gpdk045`) or foundry standard-cell (`gsclib045`) files are included in this repository; reproducing Spectre simulations requires separate licensed access to Cadence Virtuoso, Spectre, and the PDK.
+- **Source paper content:** Reference figures and published benchmark tables cited inside `docs/HPSC_Standard_Cells_DCMOS.pptx` remain the copyright of IEEE and the original paper authors (Yadav, Oude Alink, and Kokkeler, IEEE TCAD, vol. 45, no. 3, Mar. 2026).
