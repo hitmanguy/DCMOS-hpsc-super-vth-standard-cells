@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify-scripts-and-library:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Syntax check Python scripts
+        run: python -m py_compile scripts/*.py
+
+      - name: Run unit & library integrity tests
+        run: python -m pytest -v
+
+      - name: Verify benchmark script summary
+        run: python scripts/plot_benchmarks.py --no-plots

@@ -1,0 +1,25 @@
+# Cadence Virtuoso transient / lock files
+*.cdslck
+*.cdslck.*
+*.oa-
+*.log
+cds.log*
+panic.log*
+results/
+**/maestro/results/
+**/maestro/history/
+**/maestro/test_states/
+**/maestro_ocean/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
