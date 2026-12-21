@@ -225,20 +225,6 @@ python scripts/plot_benchmarks.py
 5. **Akshat Kashyap**
 6. **Anirudh R Rao**
 
-## Reference Citation
-
-```bibtex
-@article{yadav2026supervth,
-  author  = {Yadav, S. and Oude Alink, M. and Kokkeler, A.},
-  title   = {Super-Vth Standard Cells with Improved EDP},
-  journal = {IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems},
-  volume  = {45},
-  number  = {3},
-  year    = {2026},
-  month   = {mar}
-}
-```
-
 ## License
 
 Released under the [MIT License](LICENSE).
